@@ -10,8 +10,7 @@ This is achieved by using a custom interface generator to produce images filled 
 
 ![Aftermath output example](https://i.ibb.co/djWmdf4/Screenshot-2020-12-17-131901.png)
 
-## How it's made
-I will be posting code snippets from Aftermath in this GitHub repo
+## [How it's made](https://github.com/Cufee/aftermath/wiki/How-it's-made)
 
 ### Supported features:
 * [Replay Processing](https://github.com/Cufee/aftermath/wiki/Replay-Processing)
