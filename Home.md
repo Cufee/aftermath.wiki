@@ -1,4 +1,4 @@
-# Welcome to the Aftermath wiki!
+# Welcome to the Aftermath Wiki!
 Here you can find more information on the features Aftermath offers and setup guides.
 
 ## What is Aftermath?
