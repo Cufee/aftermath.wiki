@@ -1,0 +1,1 @@
+Aftermath can process replays from World Of Tanks Blitz.
