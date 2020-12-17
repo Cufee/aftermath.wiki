@@ -1,1 +1,1 @@
-### Aftermath started as a small Python script and grew into a big project written with Python and Go, using MongoDB, Docker and NGINX.
+Aftermath started as a small Python script and grew into a big project written with Python and Go, using MongoDB, Docker and NGINX.
