@@ -2,7 +2,7 @@
 Here you can find more information on the features Aftermath offers and setup guides.
 
 ### Supported features:
-* Replay Processing
+* [Replay Processing](https://github.com/Cufee/aftermath/wiki/Replay-Processing)
 * Player session stats
 * Customization for player sessions
 * Per-user language selection
