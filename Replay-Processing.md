@@ -1,5 +1,3 @@
-***
-
 ## Aftermath can process replays from World Of Tanks Blitz using [WoTInspector.com](wotinspector.com).
 * All replays processed using Aftermath will be uploaded to wotinspector.com
 * Uploaded replays are named "Aftermath"
@@ -16,5 +14,3 @@ To enable this feature, head into a text channel where Aftermath has the proper 
 To process a replay, send the file to a text channel where replay processing is enabled. The bot will then respond with an Embed with some helpful reactions and a picture with a replay summary.
 * Some replays are broken and cannot be processed correctly, you will see an appropriate error message in case your replay cannot be processed.
 * Damage Blocked is broken in most replays and is calculated based on the number of shots your tank bounced multiplied by the average alpha of enemy vehicles.
-
-***
