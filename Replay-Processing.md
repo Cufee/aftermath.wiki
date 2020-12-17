@@ -8,6 +8,8 @@
 ### Enabling Replay processing on your server
 To enable this feature, head into a text channel where Aftermath has the proper permissions and type "v-LookHere". You will see a confirmation message from the bot shortly after.
 
+![](https://i.ibb.co/6PpvtQy/Screenshot-2020-12-17-131901.png)
+
 ***
 
 ### Using Aftermath to process a replay
