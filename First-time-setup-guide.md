@@ -1,0 +1,1 @@
+Setting up Aftermath on your server is easier than ever!
