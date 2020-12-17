@@ -17,3 +17,4 @@ To process a replay, send the file to a text channel where replay processing is 
 * Damage Blocked is broken in most replays and is calculated based on the number of shots your tank bounced multiplied by the average alpha of enemy vehicles.
 
 ![](https://i.ibb.co/T2r2gwx/Screenshot-2020-12-17-131901.png)
+* Your replay can be found on WotInspector using the MD5 hash as replay ID.
