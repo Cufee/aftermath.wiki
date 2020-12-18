@@ -8,7 +8,7 @@ The main goal of this bot is to provide a better way to track your progress with
 
 This is achieved by using a custom interface generator to produce images filled with useful data and using Discord reactions as a way to navigate through those interfaces.
 
-### [First time setup guide]()
+### [First time setup guide](https://github.com/Cufee/aftermath/wiki/First-time-setup-guide)
 
 ![Aftermath output example](https://i.ibb.co/djWmdf4/Screenshot-2020-12-17-131901.png)
 
